@@ -97,7 +97,7 @@ ol,ul{list-style:none}
 .social .ico{width:22px;height:22px;color:var(--copper)}
 .social span{font-size:.6875rem;font-weight:600;letter-spacing:.01em;color:var(--bronze-2)}
 
-.section{padding:36px var(--gutter) 0}
+.section{width:min(100% - 2*var(--gutter),1080px + 2*var(--gutter));padding:36px var(--gutter) 0}  /* content edge lines up with .hero__grid */
 .section h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.85rem,6vw,2.6rem);line-height:1.05;letter-spacing:-.015em;color:var(--bronze);margin-bottom:14px;text-wrap:balance}
 .lede{font-size:1.125rem;line-height:1.5;color:var(--bronze);max-width:42rem}
 .section p{max-width:42rem}
@@ -154,6 +154,9 @@ html.sheet-open{overflow:hidden}
 .is-copied .copy-label > span:first-child{opacity:0;transform:translateY(-6px)}
 .is-copied .copy-label > span:last-child{opacity:1;transform:none}
 
+@media (max-width:460px),(min-width:860px) and (max-width:959px){
+  .kicker__dot{display:block;height:0;overflow:hidden}  /* breaks the line here, with no dot left hanging */
+}
 @media (min-width:700px){
   .sheet{inset:calc(var(--bar-h) + env(safe-area-inset-top,0px) + 10px) max(var(--gutter),env(safe-area-inset-right,0px)) auto auto;width:min(380px,calc(100vw - 2 * var(--gutter)))}
   .sheet__panel{max-width:none;border-radius:24px;padding:16px 20px 20px;max-height:calc(100svh - var(--bar-h) - 24px);overflow:auto;transform:translate3d(0,-6px,0) scale(.96);opacity:0;transition:transform .28s var(--out),opacity .18s var(--out);box-shadow:0 24px 50px -20px rgba(59,40,18,.35),inset 0 0 0 1px var(--line)}
@@ -169,7 +172,7 @@ html.sheet-open{overflow:hidden}
   .figure{width:168px;height:210px;border-radius:18px}
   .name{font-size:clamp(2.6rem,4vw,3.4rem)}
   .pitch{font-size:1.35rem}
-  .hero__actions{align-content:start}
+  .hero__actions{align-content:stretch}
   .socials{grid-template-columns:repeat(6,minmax(0,1fr))}
   .socials--me{grid-template-columns:repeat(4,minmax(0,1fr))}
   .cards{grid-template-columns:1fr 1fr;gap:12px}
@@ -250,7 +253,7 @@ html.sheet-open{overflow:hidden}
           </picture>
         </div>
         <div class="hero__info">
-          <p class="kicker">Sacramento · Roofers only</p>
+          <p class="kicker">Sacramento <span class="kicker__dot">·</span> Roofers only</p>
           <h1 class="name" id="name"><span class="name__line name__first"><span class="name__in">Sayed</span></span> <span class="name__line name__last"><span class="name__in">Sultani</span></span></h1>
           <p class="role">Founder, Kova Media</p>
           <p class="pitch">I run roofing marketing, and I do the work myself.</p>
