@@ -10,6 +10,8 @@ class H(http.server.SimpleHTTPRequestHandler):
     protocol_version = 'HTTP/1.1'
     def end_headers(self):
         # mirror vercel.json: fonts are immutable, everything else revalidates
+        if self.path.split('?', 1)[0].endswith('.vcf'):
+            self.send_header('Content-Disposition', 'inline; filename="Sayed Sultani.vcf"')
         if '/assets/fonts/' in self.path:
             self.send_header('Cache-Control', 'public, max-age=31536000, immutable')
         else:

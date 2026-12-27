@@ -5,39 +5,34 @@
 <meta name="viewport" content="width=1200">
 <title>OG render</title>
 <style>
-@font-face{font-family:"Archivo Display";src:url("/assets/fonts/archivo-vf.woff2") format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:block}
 @font-face{font-family:"Archivo";src:url("/assets/fonts/archivo-vf.woff2") format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:block}
+@font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif.woff2") format("woff2");font-style:normal;font-display:block}
 @font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif-italic.woff2") format("woff2");font-style:italic;font-display:block}
-html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#0A0908}
-.backdrop{position:fixed;inset:0;width:1200px;height:630px;background:radial-gradient(50% 60% at 74% 34%,rgba(150,100,52,.5),rgba(40,27,15,0) 75%),#100D0A}
-.backdrop canvas{position:absolute;inset:0;width:100%;height:100%}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#F3F1EF;color:#3B2812}
 .hero{position:relative;width:1200px;height:630px}
-.figure{position:absolute;right:70px;bottom:-40px;height:640px;aspect-ratio:848/990}
-.figure img{width:100%;height:100%;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
-.k{position:absolute;left:72px;top:64px;width:30px;height:38px;background:#F3F1EF;-webkit-mask:url("/assets/brand/kova-k-white.png") center/contain no-repeat;mask:url("/assets/brand/kova-k-white.png") center/contain no-repeat}
-.txt{position:absolute;left:72px;bottom:86px}
-h1{margin:0;font-family:"Archivo Display";font-weight:800;font-stretch:125%;text-transform:uppercase;color:#F3F1EF;font-size:112px;line-height:.88;letter-spacing:-.02em;}
-h1 span{display:block}
-.role{margin:26px 0 0;font-family:"Archivo";font-weight:600;font-size:30px;color:#D39E5A}
-.pitch{margin:10px 0 0;font-family:"Instrument Serif";font-style:italic;font-size:30px;line-height:1.2;color:#F3F1EF;max-width:480px;text-wrap:balance}
+.figure{position:absolute;right:72px;bottom:48px;width:340px;height:420px;border-radius:28px;overflow:hidden;background:radial-gradient(80% 70% at 50% 18%,#3A2716,#1A120C 72%)}
+.figure img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.k{position:absolute;left:72px;top:64px;width:30px;height:38px;background:#3B2812;-webkit-mask:url("/assets/brand/kova-k-white.png") center/contain no-repeat;mask:url("/assets/brand/kova-k-white.png") center/contain no-repeat}
+.txt{position:absolute;left:72px;bottom:86px;max-width:640px}
+.kicker{margin:0 0 14px;font-family:"Archivo";font-weight:600;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:#7C501D}
+h1{margin:0;font-family:"Instrument Serif";font-weight:400;color:#3B2812;font-size:84px;line-height:.92;letter-spacing:-.02em}
+.role{margin:18px 0 0;font-family:"Archivo";font-weight:600;font-size:28px;color:#7C501D}
+.pitch{margin:12px 0 0;font-family:"Instrument Serif";font-style:italic;font-size:30px;line-height:1.2;color:#3B2812;max-width:520px}
 </style>
 </head>
 <body>
-<div class="backdrop"></div>
 <div class="hero">
-  <div class="figure"><img src="/assets/img/sayed-848.webp" alt=""></div>
   <i class="k"></i>
+  <div class="figure"><img src="/assets/img/sayed-848.webp" alt=""></div>
   <div class="txt">
-    <h1><span>Sayed</span><span>Sultani</span></h1>
+    <p class="kicker">Roofers only</p>
+    <h1>Sayed Sultani</h1>
     <p class="role">Founder, Kova Media</p>
-    <p class="pitch">I buy attention and turn it into revenue you can actually trace.</p>
+    <p class="pitch">I run roofing marketing, and I do the work myself.</p>
   </div>
 </div>
-<script type="module">
-  const m = await import('/assets/backdrop.js');
-  m.start({ reduce: true });
-  await document.fonts.ready;
-  document.documentElement.dataset.ready = '1';
+<script>
+  document.fonts.ready.then(() => { document.documentElement.dataset.ready = '1'; });
 </script>
 </body>
 </html>
