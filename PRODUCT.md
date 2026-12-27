@@ -55,7 +55,7 @@ what the spend bought. He came up through sales before marketing.
 - Two link sets: Business (Kova Media) and Personal (Sayed).
 - Audience line covers every Kova lane: e-commerce/DTC, streetwear, roofing and
   home services.
-- Contact: (916) 823-6820 (call or text), contact@kovamedia.agency.
+- Contact: (916) 823-6920 (call or text), contact@kovamedia.agency.
 - Must fit every phone and desktop width with no horizontal overflow.
 
 ## Brand Commitments

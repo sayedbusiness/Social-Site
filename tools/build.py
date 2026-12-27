@@ -29,7 +29,7 @@ PERSON = {
     "last": "Sultani",
     "org": "Kova Media",
     "title": "Founder",
-    "tel": "+19168236820",
+    "tel": "+19168236920",
     "email": "contact@kovamedia.agency",
     "site": "https://www.kovamedia.agency",
     "note": "Founder of Kova Media. Paid media, creative and the tracking that connects them.",
