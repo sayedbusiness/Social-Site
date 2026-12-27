@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome", headless=True, args=["--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=metal"])
     pg = b.new_context(viewport={"width": 1200, "height": 630}, device_scale_factor=2).new_page()
-    pg.goto("http://127.0.0.1:8787/tools/og.html?forcegl", wait_until="networkidle")
+    pg.goto("http://127.0.0.1:8787/tools/og.html", wait_until="networkidle")
     pg.wait_for_function("document.documentElement.dataset.ready === '1'")
     pg.wait_for_timeout(900)
     tmp = ROOT / "tools" / ".og@2x.png"

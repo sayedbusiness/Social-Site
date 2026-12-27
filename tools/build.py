@@ -29,10 +29,10 @@ PERSON = {
     "last": "Sultani",
     "org": "Kova Media",
     "title": "Founder",
-    "tel": "+19168236820",
+    "tel": "+19168236920",
     "email": "contact@kovamedia.agency",
     "site": "https://www.kovamedia.agency",
-    "note": "Founder of Kova Media. Paid media, creative and the tracking that connects them.",
+    "note": "Founder of Kova Media, a roofing marketing agency. Ads, creative, booking pages and tracking.",
     "social": [
         ("instagram", "https://www.instagram.com/sayedsalez"),
         ("linkedin", "https://www.linkedin.com/in/sayed-sultani"),
@@ -45,6 +45,7 @@ ICONS = [
     "instagram-logo", "tiktok-logo", "linkedin-logo", "youtube-logo", "x-logo",
     "facebook-logo", "globe-simple", "phone", "chat-circle-text", "envelope-simple",
     "user-plus", "export", "copy", "check", "x", "arrow-up-right", "arrow-right", "paper-plane-tilt",
+    "calendar-blank",
 ]
 
 
